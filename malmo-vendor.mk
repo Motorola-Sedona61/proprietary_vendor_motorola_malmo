@@ -107,8 +107,6 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/malmo/proprietary/vendor/etc/init/init.qti.fm.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.qti.fm.rc \
     vendor/motorola/malmo/proprietary/vendor/etc/init/motorola.hardware.camera.desktop@2.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/motorola.hardware.camera.desktop@2.0-service.rc \
     vendor/motorola/malmo/proprietary/vendor/etc/init/motorola.hardware.fdr.service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/motorola.hardware.fdr.service.rc \
-    vendor/motorola/malmo/proprietary/vendor/etc/init/motorola.hardware.health.service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/motorola.hardware.health.service.rc \
-    vendor/motorola/malmo/proprietary/vendor/etc/init/motorola.hardware.health.storage.service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/motorola.hardware.health.storage.service.rc \
     vendor/motorola/malmo/proprietary/vendor/etc/init/nicmd.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/nicmd.rc \
     vendor/motorola/malmo/proprietary/vendor/etc/init/port-bridge.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/port-bridge.rc \
     vendor/motorola/malmo/proprietary/vendor/etc/init/qcrilNrd.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/qcrilNrd.rc \
@@ -586,7 +584,6 @@ PRODUCT_PACKAGES += \
     libmot_chi_desktop_helper \
     libmot_engine_settings \
     libmotext_inf \
-    libmotohid \
     libmpbase \
     libnicm \
     libnicm_dsi \
@@ -686,9 +683,6 @@ PRODUCT_PACKAGES += \
     motorola.hardware.camera.desktop@1.0 \
     motorola.hardware.camera.desktop@2.0 \
     motorola.hardware.fdr-V1-ndk \
-    motorola.hardware.health.aidl-V1-ndk \
-    motorola.hardware.health.storage.aidl-V1-ndk \
-    motorola.hardware.health.storage@1.0 \
     motorola.hardware.tcmdaidl-V1-ndk \
     qcrilInterfaces \
     qcrilIntermodulemsgs \
@@ -894,8 +888,6 @@ PRODUCT_PACKAGES += \
     imsdcservice-saidl.xml \
     manifest_IMoto_Fingerprint.xml \
     motorola.hardware.fdr.service.xml \
-    motorola.hardware.health.service.xml \
-    motorola.hardware.health.storage.service.xml \
     mwqem-saidl.xml \
     qcrilhook-saidl.xml \
     qms-saidl.xml \
@@ -926,8 +918,6 @@ PRODUCT_PACKAGES += \
     com.motorola.hardware.display.touch-service \
     motorola.hardware.camera.desktop@2.0-service \
     motorola.hardware.fdr-service \
-    motorola.hardware.health-service \
-    motorola.hardware.health.storage-service \
     qcrilNrd \
     vendor.qti.camera.provider-service_64 \
     vendor.qti.media.c2@1.0-service \
