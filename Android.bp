@@ -4,6 +4,7 @@
 
 soong_namespace {
     imports: [
+        "device/motorola/malmo",
         "device/motorola/sm6375-common",
         "vendor/motorola/sm6375-common",
         "hardware/qcom-caf/sm6375-6.1",
@@ -16643,6 +16644,7 @@ cc_prebuilt_binary {
                 "proprietary/vendor/bin/hw/android.hardware.biometrics.fingerprint@2.1-service-jv",
             ],
             shared_libs: [
+                "libmalmo_jiiov",
                 "libcutils",
                 "liblog",
                 "libbase",
