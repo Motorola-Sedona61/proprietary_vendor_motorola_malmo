@@ -2582,31 +2582,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "com.motorola.hardware.display.touch-V3-ndk",
-    owner: "motorola",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/com.motorola.hardware.display.touch-V3-ndk.so",
-            ],
-            shared_libs: [
-                "libbinder_ndk",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
     name: "com.qti.chiusecaseselector",
     owner: "motorola",
     strip: {
@@ -16144,15 +16119,6 @@ prebuilt_etc_xml {
 }
 
 prebuilt_etc_xml {
-    name: "com.motorola.hardware.display.touch.xml",
-    owner: "motorola",
-    src: "proprietary/vendor/etc/vintf/manifest/com.motorola.hardware.display.touch.xml",
-    filename_from_src: true,
-    sub_dir: "vintf/manifest",
-    soc_specific: true,
-}
-
-prebuilt_etc_xml {
     name: "dataconnection-saidl.xml",
     owner: "motorola",
     src: "proprietary/vendor/etc/vintf/manifest/dataconnection-saidl.xml",
@@ -16702,38 +16668,6 @@ cc_prebuilt_binary {
                 "com.motorola.hardware.display.panel-V1-ndk",
                 "libbinder_ndk",
                 "libbase",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    relative_install_path: "hw",
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
-    name: "com.motorola.hardware.display.touch-service",
-    owner: "motorola",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/hw/com.motorola.hardware.display.touch-service",
-            ],
-            shared_libs: [
-                "libbinder_ndk",
-                "libhidlbase",
-                "libutils",
-                "libcutils",
-                "liblog",
-                "libbase",
-                "com.motorola.hardware.display.touch-V3-ndk",
                 "libc++",
                 "libc",
                 "libm",
