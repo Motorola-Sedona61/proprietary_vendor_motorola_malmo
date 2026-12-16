@@ -16062,6 +16062,7 @@ cc_prebuilt_binary {
                 "proprietary/vendor/bin/hw/android.hardware.biometrics.fingerprint@2.1-goodixservice",
             ],
             shared_libs: [
+                "libmalmo_fingerprint",
                 "libcutils",
                 "liblog",
                 "libutils",
@@ -16095,7 +16096,7 @@ cc_prebuilt_binary {
                 "proprietary/vendor/bin/hw/android.hardware.biometrics.fingerprint@2.1-service-jv",
             ],
             shared_libs: [
-                "libmalmo_jiiov",
+                "libmalmo_fingerprint",
                 "libcutils",
                 "liblog",
                 "libbase",
